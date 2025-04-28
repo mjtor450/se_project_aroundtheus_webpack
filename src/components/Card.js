@@ -9,7 +9,7 @@ export default class Card {
   _setEventListeners() {
     const cardImage = this._cardElement.querySelector(".card__image");
     cardImage.addEventListener("click", () =>
-      this._handleImageClick(this._name, this._link)
+      this._handleImageClick({ name: this._name, link: this._link })
     );
 
     const likeButton = this._cardElement.querySelector(".card__like-button");
@@ -25,7 +25,7 @@ export default class Card {
     });
   }
 
-  getView() {
+  generateCard() {
     this._cardElement = document
       .querySelector(this._cardSelector)
       .content.querySelector(".card")

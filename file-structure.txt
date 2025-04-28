@@ -1,0 +1,44 @@
+./src/images/bald-mountains.png
+./src/images/Edit+Button+hover.svg
+./src/images/Cursor.png
+./src/images/Around the U.S_files/bald-mountains.png
+./src/images/Around the U.S_files/yosemite-valley-1.jpg
+./src/images/Around the U.S_files/vanoise-national-park-1.png
+./src/images/Around the U.S_files/lake-louise.png
+./src/images/Around the U.S_files/index.js
+./src/images/Around the U.S_files/latemar.png
+./src/images/Around the U.S_files/Logo+white.svg
+./src/images/Around the U.S_files/jacques-cousteau-1.jpg
+./src/images/Around the U.S_files/lago-di-braies-1.png
+./src/images/yosemite-valley-1.jpg
+./src/images/Profile+Edit+Button.svg
+./src/images/vanoise-national-park-1.png
+./src/images/Add_button.svg
+./src/images/lake-louise.png
+./src/images/closeIcon.svg
+./src/images/Trash-button.svg
+./src/images/Add+button+hover.svg
+./src/images/Add+Button.svg
+./src/images/latemar.png
+./src/images/Edit+Button.svg
+./src/images/Logo+white.svg
+./src/images/Profile+Add+Button.svg
+./src/images/Close+Icon.svg
+./src/images/Add+Button+Active.svg
+./src/images/1280_dimensions.png
+./src/images/jacques-cousteau-1.jpg
+./src/images/card+like+inactive.svg
+./src/images/card-like-active.svg
+./src/images/Heart+Hover.svg
+./src/images/Logo.svg
+./src/images/lago-di-braies-1.png
+./src/images/Pen_edit_button.svg
+./src/index.js
+./src/index.css
+./blocks/card.css
+./blocks/page.css
+./blocks/modal.css
+./blocks/cards.css
+./blocks/header.css
+./blocks/footer.css
+./blocks/profile.css
